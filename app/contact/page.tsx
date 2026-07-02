@@ -71,15 +71,15 @@ export default function ContactPage() {
     };
 
     return (
-        <div className="min-h-screen flex items-center justify-center bg-gray-100 px-4">
+        <div className="min-h-[calc(100vh-65px)] flex items-center justify-center bg-slate-50/50 px-4">
 
-            <div className="w-full max-w-lg bg-white rounded-lg shadow-lg p-8">
+            <div className="w-full max-w-lg bg-white rounded-xl border border-slate-200/60 shadow-xs p-8">
 
-                <h1 className="text-3xl font-bold text-black text-center mb-2">
+                <h1 className="text-2xl font-bold text-slate-900 text-center mb-1">
                     Contact Us
                 </h1>
 
-                <p className="text-gray-500 text-center mb-6">
+                <p className="text-slate-500 text-center text-sm mb-6">
                     We'd love to hear from you.
                 </p>
 

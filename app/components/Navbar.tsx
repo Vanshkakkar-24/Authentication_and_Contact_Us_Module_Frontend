@@ -20,21 +20,23 @@ export default function Navbar() {
     };
 
     return (
-        <nav className="bg-white shadow-md">
+        <nav className="bg-white border-b border-slate-200/80">
             <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
 
                 <Link
                     href="/"
-                    className="text-2xl font-bold text-blue-600"
+                    className="text-xl font-semibold text-slate-950 tracking-tight hover:opacity-80 transition-opacity"
                 >
                     UrsTech Solutions
                 </Link>
 
-                <div className="flex gap-6">
+                <div className="flex items-center gap-6">
 
                     <Link
                         href="/"
-                        className="hover:text-blue-600"
+                        className={`text-sm font-medium transition-colors ${
+                            pathname === "/" ? "text-slate-950 font-semibold" : "text-slate-600 hover:text-slate-950"
+                        }`}
                     >
                         Home
                     </Link>
@@ -43,14 +45,18 @@ export default function Navbar() {
                         <>
                             <Link
                                 href="/register"
-                                className="hover:text-blue-600"
+                                className={`text-sm font-medium transition-colors ${
+                                    pathname === "/register" ? "text-slate-950 font-semibold" : "text-slate-600 hover:text-slate-950"
+                                }`}
                             >
                                 Register
                             </Link>
 
                             <Link
                                 href="/login"
-                                className="hover:text-blue-600"
+                                className={`text-sm font-medium transition-colors ${
+                                    pathname === "/login" ? "text-slate-950 font-semibold" : "text-slate-600 hover:text-slate-950"
+                                }`}
                             >
                                 Login
                             </Link>
@@ -59,7 +65,9 @@ export default function Navbar() {
 
                     <Link
                         href="/contact"
-                        className="hover:text-blue-600"
+                        className={`text-sm font-medium transition-colors ${
+                            pathname === "/contact" ? "text-slate-950 font-semibold" : "text-slate-600 hover:text-slate-950"
+                        }`}
                     >
                         Contact
                     </Link>
@@ -67,7 +75,7 @@ export default function Navbar() {
                     {isLoggedIn && (
                         <button
                             onClick={handleLogout}
-                            className="hover:text-blue-600"
+                            className="text-sm font-medium text-slate-600 hover:text-slate-950 transition-colors cursor-pointer"
                         >
                             Logout
                         </button>

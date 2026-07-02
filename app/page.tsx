@@ -11,32 +11,32 @@ export default function HomePage() {
     }, []);
 
     return (
-        <main className="min-h-[90vh] flex items-center justify-center bg-gray-100">
+        <main className="min-h-[calc(100vh-65px)] flex items-center justify-center bg-slate-50/50 px-4">
 
-            <div className="bg-white p-10 rounded-lg shadow-lg text-center">
+            <div className="bg-white p-8 rounded-xl border border-slate-200/60 shadow-xs text-center max-w-md w-full">
 
-                <h1 className="text-4xl text-black font-bold mb-4">
+                <h1 className="text-3xl font-bold text-slate-900 tracking-tight mb-2">
                     Welcome
                 </h1>
 
-                <p className="text-gray-600 mb-8">
+                <p className="text-slate-500 text-sm mb-6">
                     Authentication & Contact Form
                 </p>
 
-                <div className="flex gap-4 justify-center">
+                <div className="flex gap-3 justify-center">
 
                     {!isLoggedIn && (
                         <>
                             <Link
                                 href="/register"
-                                className="bg-blue-600 text-white px-5 py-2 rounded"
+                                className="bg-slate-900 text-white px-5 py-2.5 rounded-md hover:bg-slate-800 transition-colors text-sm font-medium shadow-xs cursor-pointer"
                             >
                                 Register
                             </Link>
 
                             <Link
                                 href="/login"
-                                className="bg-green-600 text-white px-5 py-2 rounded"
+                                className="bg-white text-slate-700 border border-slate-200 px-5 py-2.5 rounded-md hover:bg-slate-50 transition-colors text-sm font-medium shadow-xs cursor-pointer"
                             >
                                 Login
                             </Link>
@@ -45,7 +45,7 @@ export default function HomePage() {
 
                     <Link
                         href="/contact"
-                        className="bg-gray-700 text-white px-5 py-2 rounded"
+                        className="bg-white text-slate-700 border border-slate-200 px-5 py-2.5 rounded-md hover:bg-slate-50 transition-colors text-sm font-medium shadow-xs cursor-pointer"
                     >
                         Contact
                     </Link>

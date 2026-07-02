@@ -54,15 +54,15 @@ export default function LoginPage() {
     };
 
     return (
-        <div className="min-h-screen flex items-center justify-center bg-gray-100">
+        <div className="min-h-[calc(100vh-65px)] flex items-center justify-center bg-slate-50/50 px-4">
 
-            <div className="w-full max-w-md bg-white rounded-lg shadow-lg p-8">
+            <div className="w-full max-w-md bg-white rounded-xl border border-slate-200/60 shadow-xs p-8">
 
-                <h1 className="text-3xl font-bold text-center text-black mb-2">
+                <h1 className="text-2xl font-bold text-center text-slate-900 mb-1">
                     Login
                 </h1>
 
-                <p className="text-gray-500 text-center mb-6">
+                <p className="text-slate-500 text-center text-sm mb-6">
                     Welcome Back
                 </p>
 
@@ -98,11 +98,11 @@ export default function LoginPage() {
 
                 </form>
 
-                <p className="text-center text-black mt-6 text-sm">
+                <p className="text-center text-slate-600 mt-6 text-sm">
                     Don't have an account?{" "}
                     <Link
                         href="/register"
-                        className="text-blue-600 font-semibold"
+                        className="text-slate-900 font-semibold underline hover:text-slate-700 transition-colors"
                     >
                         Register
                     </Link>

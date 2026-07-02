@@ -5,6 +5,7 @@ import { register } from "@/services/auth.service";
 import Button from "../components/Button";
 import Input from "../components/Input";
 import { useRouter } from "next/navigation";
+import Link from "next/link";
 
 export default function RegisterPage() {
     const [formData, setFormData] = useState({
@@ -60,15 +61,15 @@ export default function RegisterPage() {
     };
 
     return (
-        <div className="min-h-screen flex items-center justify-center bg-gray-100">
+        <div className="min-h-[calc(100vh-65px)] flex items-center justify-center bg-slate-50/50 px-4">
 
-            <div className="w-full max-w-md bg-white rounded-lg shadow-lg p-8">
+            <div className="w-full max-w-md bg-white rounded-xl border border-slate-200/60 shadow-xs p-8">
 
-                <h1 className="text-3xl font-bold text-black text-center mb-2">
+                <h1 className="text-2xl font-bold text-slate-900 text-center mb-1">
                     Register
                 </h1>
 
-                <p className="text-gray-500 text-center mb-6">
+                <p className="text-slate-500 text-center text-sm mb-6">
                     Create your account
                 </p>
 
@@ -113,14 +114,14 @@ export default function RegisterPage() {
 
                 </form>
 
-                <p className="text-center mt-6 text-black text-sm">
+                <p className="text-center mt-6 text-slate-600 text-sm">
                     Already have an account?{" "}
-                    <a
+                    <Link
                         href="/login"
-                        className="text-blue-600 font-semibold"
+                        className="text-slate-900 font-semibold underline hover:text-slate-700 transition-colors"
                     >
                         Login
-                    </a>
+                    </Link>
                 </p>
 
             </div>

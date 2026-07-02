@@ -11,7 +11,7 @@ export default function Button({
     return (
         <button
             {...props}
-            className="w-full bg-blue-600 text-white py-3 rounded-md hover:bg-blue-700 transition disabled:opacity-50"
+            className="w-full bg-slate-900 text-white py-2.5 px-4 rounded-md hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-slate-900/20 active:bg-slate-950 transition-colors disabled:opacity-50 text-sm font-medium cursor-pointer"
         >
             {children}
         </button>
