@@ -4,6 +4,7 @@ import { useState } from "react";
 import { submitContact } from "@/services/contact.service";
 import Button from "../components/Button";
 import Input from "../components/Input";
+import { useRouter } from "next/navigation";
 
 export default function ContactPage() {
     const [formData, setFormData] = useState({
@@ -14,6 +15,7 @@ export default function ContactPage() {
     });
 
     const [loading, setLoading] = useState(false);
+    const router = useRouter();
 
     const handleChange = (
         e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
@@ -42,6 +44,8 @@ export default function ContactPage() {
                 subject: "",
                 message: "",
             });
+
+            router.push("/");
 
         } catch (error: any) {
 

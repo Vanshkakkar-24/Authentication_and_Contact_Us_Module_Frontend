@@ -5,6 +5,7 @@ import Link from "next/link";
 import { login } from "@/services/auth.service";
 import Button from "../components/Button";
 import Input from "../components/Input";
+import { useRouter } from "next/navigation";
 
 export default function LoginPage() {
     const [formData, setFormData] = useState({
@@ -13,6 +14,7 @@ export default function LoginPage() {
     });
 
     const [loading, setLoading] = useState(false);
+    const router = useRouter();
 
     const handleChange = (
         e: React.ChangeEvent<HTMLInputElement>
@@ -39,7 +41,7 @@ export default function LoginPage() {
 
             console.log(response);
 
-            // Later we'll redirect to dashboard
+            router.push("/");
 
         } catch (error: any) {
             alert(

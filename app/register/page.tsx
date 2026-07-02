@@ -4,6 +4,7 @@ import { useState } from "react";
 import { register } from "@/services/auth.service";
 import Button from "../components/Button";
 import Input from "../components/Input";
+import { useRouter } from "next/navigation";
 
 export default function RegisterPage() {
     const [formData, setFormData] = useState({
@@ -13,6 +14,7 @@ export default function RegisterPage() {
     });
 
     const [loading, setLoading] = useState(false);
+    const router = useRouter();
 
     const handleChange = (
         e: React.ChangeEvent<HTMLInputElement>
@@ -42,6 +44,8 @@ export default function RegisterPage() {
                 email: "",
                 password: "",
             });
+
+            router.push("/");
 
         } catch (error: any) {
             alert(
