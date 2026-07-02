@@ -35,6 +35,8 @@ export default function RegisterPage() {
 
             const response = await register(formData);
 
+            localStorage.setItem("token", response.data.token);
+
             alert(response.message);
 
             console.log(response);
@@ -111,7 +113,7 @@ export default function RegisterPage() {
 
                 </form>
 
-                <p className="text-center mt-6 text-sm">
+                <p className="text-center mt-6 text-black text-sm">
                     Already have an account?{" "}
                     <a
                         href="/login"

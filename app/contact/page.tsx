@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { submitContact } from "@/services/contact.service";
 import Button from "../components/Button";
 import Input from "../components/Input";
@@ -17,6 +17,12 @@ export default function ContactPage() {
     const [loading, setLoading] = useState(false);
     const router = useRouter();
 
+    useEffect(() => {
+        if (!localStorage.getItem("token")) {
+            router.push("/login");
+        }
+    }, [router]);
+
     const handleChange = (
         e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
     ) => {
@@ -30,6 +36,11 @@ export default function ContactPage() {
         e: React.FormEvent
     ) => {
         e.preventDefault();
+
+        if (!localStorage.getItem("token")) {
+            router.push("/login");
+            return;
+        }
 
         try {
             setLoading(true);
